@@ -68,7 +68,7 @@ class AppViewModel(
     private val _showEmergencyAlert = MutableStateFlow<Boolean>(false)
     val showEmergencyAlert: StateFlow<Boolean> = _showEmergencyAlert
 
-    private val hfToken = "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"
+    private val hfToken = "hf_xxxxxxxxxxxxxxx"
     private val hfRouterUrl = "https://router.huggingface.co/v1/chat/completions"
     private val routerModels = listOf(
         "google/gemma-2-2b-it",
